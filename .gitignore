@@ -23,3 +23,10 @@ FedML-IoT/raspberry_pi/Transformer-related/
 .flake8
 FedML-Server/RUL-related/experiments/
 FedML-Server/RUL-related/datasets/
+
+# FATRAF 2 runtime artifacts
+/runs/
+/local_data/
+__pycache__/
+*.py[cod]
+.venv/

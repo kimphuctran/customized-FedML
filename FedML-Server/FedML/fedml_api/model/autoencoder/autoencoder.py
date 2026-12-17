@@ -25,7 +25,7 @@ class Encoder(nn.Module):
         x = self.flatten(x)
         for i, l in enumerate(self.linears):
             x = F.relu(l(x))
-            x = nn.Dropout(p=self.dropout)(x)
+            x = F.dropout(x, p=self.dropout, training=self.training)
         x = self.unflatten(x)
         return x
 
@@ -53,8 +53,9 @@ class Decoder(nn.Module):
     def forward(self, x):
         x = self.flatten(x)
         for i, l in enumerate(self.linears):
-            x = F.relu(l(x))
-            x = nn.Dropout(p=self.dropout)(x)
+            x = l(x)
+            if i < len(self.linears) - 1:
+                x = F.dropout(F.relu(x), p=self.dropout, training=self.training)
         x = self.unflatten(x)
         return x
 

@@ -81,8 +81,8 @@ class TransformerEncoderLayer(nn.Module):
 def attention(query, key, value, device, mask=None, dropout=0.0):
     """Compute the Scaled Dot-Product Attention"""
     query = query.to(device)
-    key = query.to(device)
-    value = query.to(device)
+    key = key.to(device)
+    value = value.to(device)
     d_k = query.size(-1)
     scores = torch.matmul(query, key.transpose(-2, -1)) / math.sqrt(d_k)
     if mask is not None:
@@ -116,7 +116,7 @@ class MultiHeadAttention(nn.Module):
         query, key, value = [l(x).view(nbatches, -1, self.h, self.d_k).transpose(1, 2)
                              for l, x in zip(self.linears, (query, key, value))]
         # 2) Apply attention on all the projected vectors in batch
-        x, self.attn = attention(query, key, value, self.device, mask=mask, dropout=self.p)
+        x, self.attn = attention(query, key, value, query.device, mask=mask, dropout=self.p if self.training else 0.0)
         # 3) "Concat" using a view and apply a final linear
         x = x.transpose(1, 2).contiguous().view(
             nbatches, -1, self.h * self.d_k)

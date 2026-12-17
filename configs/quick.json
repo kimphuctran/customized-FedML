@@ -1,0 +1,9 @@
+{
+  "window": 64,
+  "latent": 32,
+  "auto_rounds": 2,
+  "rounds": 2,
+  "auto_epochs": 1,
+  "epochs": 1,
+  "batch_size": 64
+}
