@@ -7,6 +7,23 @@ FATRAF Transformer server, client, simulator and inference launchers with a
 synchronous FedAvg protocol. The old LockEdge, VAE-LSTM, RUL and FedML code
 remain in the repository; those workflows are **not** validated by this release.
 
+## Results dashboard
+
+[Open the offline dashboard](docs/results-dashboard.html) after cloning or downloading the repository. The report runs in a local browser without a server.
+
+![Running results dashboard](docs/images/interface.webp)
+
+The actual quick simulation used three ECG clients, two autoencoder rounds and two reconstructor rounds. The dashboard shows endpoint precision, recall and F1, local thresholds and time-indexed anomaly scores. These are smoke-test results, not optimized benchmark figures.
+
+[Quick-run summary](docs/quick-run-summary.json) · [Score plot](docs/images/fatraf-quick-run.png)
+
+After running the ECG simulation described below, regenerate the plot:
+
+```bash
+python -m pip install matplotlib
+python docs/plot_quick_run.py runs/ecg
+```
+
 ## Install and run
 
 Python 3.10+ and a compatible PyTorch CPU/CUDA installation are required.

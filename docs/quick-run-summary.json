@@ -1,0 +1,152 @@
+{
+  "config": {
+    "window": 64,
+    "latent": 32,
+    "model": "hybrid",
+    "score_space": "latent",
+    "layers": 2,
+    "width": 16,
+    "heads": 1,
+    "dropout": 0.1,
+    "auto_epochs": 1,
+    "epochs": 1,
+    "batch_size": 64,
+    "calibration": 0.2,
+    "q": 0.05,
+    "method": "quantile",
+    "cache_mb": 128,
+    "seed": 42,
+    "auto_rounds": 2,
+    "rounds": 2,
+    "lr": 0.001
+  },
+  "history": [
+    {
+      "step": 1,
+      "stage": "ae",
+      "windows": 5316,
+      "clients": {
+        "ecg1": 1403,
+        "ecg2": 1888,
+        "ecg4": 2025
+      },
+      "weighted_loss": 0.979004918329244
+    },
+    {
+      "step": 2,
+      "stage": "ae",
+      "windows": 5316,
+      "clients": {
+        "ecg1": 1403,
+        "ecg2": 1888,
+        "ecg4": 2025
+      },
+      "weighted_loss": 0.8756167711823215
+    },
+    {
+      "step": 3,
+      "stage": "reconstructor",
+      "windows": 5316,
+      "clients": {
+        "ecg1": 1403,
+        "ecg2": 1888,
+        "ecg4": 2025
+      },
+      "weighted_loss": 1.7986787057981355
+    },
+    {
+      "step": 4,
+      "stage": "reconstructor",
+      "windows": 5316,
+      "clients": {
+        "ecg1": 1403,
+        "ecg2": 1888,
+        "ecg4": 2025
+      },
+      "weighted_loss": 0.7966685889805951
+    }
+  ],
+  "clients": {
+    "ecg1": {
+      "directory": "client_0",
+      "threshold": 1.7161718606948853,
+      "windows": 1778,
+      "alarms": 93,
+      "overlap_metrics": {
+        "tp": 85,
+        "fp": 8,
+        "fn": 247,
+        "tn": 1438,
+        "precision": 0.9139784946236559,
+        "recall": 0.2560240963855422,
+        "f1": 0.4,
+        "roc_auc": 0.7158801179823027
+      },
+      "endpoint_metrics": {
+        "tp": 85,
+        "fp": 8,
+        "fn": 184,
+        "tn": 1501,
+        "precision": 0.9139784946236559,
+        "recall": 0.3159851301115242,
+        "f1": 0.4696132596685083,
+        "roc_auc": 0.7598867759982854
+      },
+      "calibration_windows": 304
+    },
+    "ecg2": {
+      "directory": "client_1",
+      "threshold": 0.6435611248016357,
+      "windows": 1224,
+      "alarms": 180,
+      "overlap_metrics": {
+        "tp": 92,
+        "fp": 88,
+        "fn": 130,
+        "tn": 914,
+        "precision": 0.5111111111111111,
+        "recall": 0.4144144144144144,
+        "f1": 0.4577114427860697,
+        "roc_auc": 0.6491521461581342
+      },
+      "endpoint_metrics": {
+        "tp": 92,
+        "fp": 88,
+        "fn": 67,
+        "tn": 977,
+        "precision": 0.5111111111111111,
+        "recall": 0.5786163522012578,
+        "f1": 0.5427728613569321,
+        "roc_auc": 0.7487938110845366
+      },
+      "calibration_windows": 425
+    },
+    "ecg4": {
+      "directory": "client_2",
+      "threshold": 0.8402430415153503,
+      "windows": 1058,
+      "alarms": 76,
+      "overlap_metrics": {
+        "tp": 13,
+        "fp": 63,
+        "fn": 179,
+        "tn": 803,
+        "precision": 0.17105263157894737,
+        "recall": 0.06770833333333333,
+        "f1": 0.09701492537313433,
+        "roc_auc": 0.6029878752886836
+      },
+      "endpoint_metrics": {
+        "tp": 9,
+        "fp": 67,
+        "fn": 120,
+        "tn": 862,
+        "precision": 0.11842105263157894,
+        "recall": 0.06976744186046512,
+        "f1": 0.08780487804878048,
+        "roc_auc": 0.5189292479201609
+      },
+      "calibration_windows": 459
+    }
+  }
+}
