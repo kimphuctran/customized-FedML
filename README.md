@@ -1,5 +1,7 @@
 # customized-FedML — FATRAF 2.0
 
+**English** · [Français](README.fr.md) · [Nederlands](README.nl.md) · [Tiếng Việt](README.vi.md)
+
 A corrected, standalone federated time-series anomaly detector for multivariate
 and univariate signals, based on the ATRAF Transformer–Fourier architecture.
 The maintained path is the `fatraf` Python package. It replaces the former
