@@ -4,6 +4,10 @@
 
 Le paquet Python `fatraf` détecte les anomalies dans les séries temporelles à un ou plusieurs canaux. Son architecture Transformer–Fourier reprend [ATRAF 2.0](https://github.com/telagment/ATRAF) avec un protocole FedAvg synchrone. Les anciennes procédures LockEdge, VAE-LSTM, RUL et FedML sont hors du périmètre validé.
 
+**Étude originale sur ATRAF et FATRAF**
+
+Huong Thu Truong, Bac Phuong Ta, Quang Anh Le, Dan Minh Nguyen, Cong Thanh Le, Hoang Xuan Nguyen, Ha Thu Do, Hung Tai Nguyen, Kim Phuc Tran. [Light-weight federated learning-based anomaly detection for time-series data in industrial control systems](https://doi.org/10.1016/j.compind.2022.103692). *Computers in Industry*, 140 (2022), 103692.
+
 ## Tableau de bord des résultats
 
 Après avoir téléchargé ou cloné le dépôt, ouvrez le [tableau de bord](docs/results-dashboard.html) dans votre navigateur. Il fonctionne hors ligne. Sélectionnez **Français** dans le menu en haut de la page.

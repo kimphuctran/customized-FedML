@@ -4,6 +4,10 @@
 
 Gói Python `fatraf` phát hiện bất thường trong chuỗi thời gian một hoặc nhiều kênh. Kiến trúc Transformer–Fourier dựa trên [ATRAF 2.0](https://github.com/telagment/ATRAF) với giao thức FedAvg đồng bộ. Các quy trình LockEdge, VAE-LSTM, RUL và FedML cũ nằm ngoài phạm vi đã kiểm chứng.
 
+**Nghiên cứu gốc về ATRAF và FATRAF**
+
+Huong Thu Truong, Bac Phuong Ta, Quang Anh Le, Dan Minh Nguyen, Cong Thanh Le, Hoang Xuan Nguyen, Ha Thu Do, Hung Tai Nguyen, Kim Phuc Tran. [Light-weight federated learning-based anomaly detection for time-series data in industrial control systems](https://doi.org/10.1016/j.compind.2022.103692). *Computers in Industry*, 140 (2022), 103692.
+
 ## Bảng kết quả
 
 Sau khi tải hoặc sao chép kho mã, mở [bảng kết quả](docs/results-dashboard.html) trong trình duyệt. Trang hoạt động ngoại tuyến. Chọn **Tiếng Việt** trong trình đơn ở đầu trang.

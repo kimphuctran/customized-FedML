@@ -9,6 +9,10 @@ FATRAF Transformer server, client, simulator and inference launchers with a
 synchronous FedAvg protocol. The old LockEdge, VAE-LSTM, RUL and FedML code
 remain in the repository; those workflows are **not** validated by this release.
 
+**Original ATRAF and FATRAF study**
+
+Huong Thu Truong, Bac Phuong Ta, Quang Anh Le, Dan Minh Nguyen, Cong Thanh Le, Hoang Xuan Nguyen, Ha Thu Do, Hung Tai Nguyen, Kim Phuc Tran. [Light-weight federated learning-based anomaly detection for time-series data in industrial control systems](https://doi.org/10.1016/j.compind.2022.103692). *Computers in Industry*, 140 (2022), 103692.
+
 ## Results dashboard
 
 [Open the offline dashboard](docs/results-dashboard.html) after cloning or downloading the repository. The report runs in a local browser without a server.

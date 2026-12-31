@@ -19,7 +19,9 @@ figure{grid-template-columns:minmax(0,1fr)}
 </style></head>
 <body><header><b>Research results</b><span>Kim Phuc Tran · Offline report</span><select id="language" aria-label="Language"><option value="en" lang="en">English</option><option value="fr" lang="fr">Français</option><option value="nl" lang="nl">Nederlands</option><option value="vi" lang="vi">Tiếng Việt</option></select></header>
 <main><div class="top"><div><h1 id="title"></h1><p id="subtitle" class="subtitle"></p></div><label class="field" for="view">Result view<select id="view"></select></label></div><div class="cards" id="cards"></div>
-<section class="panel"><div class="toolbar"><h2 id="heading"></h2><div class="links"><a id="open" target="_blank" rel="noopener">Open full figure</a><a id="source" target="_blank" rel="noopener">Source record</a></div></div><figure><img id="image" alt=""><figcaption id="caption"></figcaption></figure><div id="table"></div></section></main>
+<section class="panel"><div class="toolbar"><h2 id="heading"></h2><div class="links"><a id="open" target="_blank" rel="noopener">Open full figure</a><a id="source" target="_blank" rel="noopener">Source record</a></div></div><figure><img id="image" alt=""><figcaption id="caption"></figcaption></figure><div id="table"></div></section>
+<p class="subtitle" style="overflow-wrap:anywhere"><a href="https://doi.org/10.1016/j.compind.2022.103692" target="_blank" rel="noopener" style="color:#176682">Original ATRAF and FATRAF study</a> · Huong Thu Truong, Bac Phuong Ta, Quang Anh Le, Dan Minh Nguyen, Cong Thanh Le, Hoang Xuan Nguyen, Ha Thu Do, Hung Tai Nguyen, Kim Phuc Tran</p>
+</main>
 <script type="application/json" id="data">{"title": "FATRAF federated anomaly detection", "subtitle": "Three-client ECG simulation · quick configuration", "views": [{"name": "ECG scores", "img": "images/fatraf-quick-run.png", "caption": "Held-out endpoint scores and local thresholds from the actual quick simulation. Accuracy varies substantially by client; this is a smoke test, not a tuned benchmark.", "cards": [["Clients", "3"], ["Training rounds", "4"], ["ECG 1 F1", "0.470"], ["ECG 4 F1", "0.088"]], "source": "quick-run-summary.json"}]}</script>
 <script>
 "use strict";
@@ -28,6 +30,7 @@ const language=document.getElementById('language');
 const requested=new URL(location.href).searchParams.get('lang');
 let locale=languages.includes(requested)?requested:'en';
 const dictionary={
+  "Original ATRAF and FATRAF study": ["Étude originale sur ATRAF et FATRAF","Oorspronkelijk onderzoek naar ATRAF en FATRAF","Nghiên cứu gốc về ATRAF và FATRAF"],
   "Language": [
     "Langue",
     "Taal",
